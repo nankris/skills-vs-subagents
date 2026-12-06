@@ -1,0 +1,8 @@
+model,task,arm,stage,completion_tokens
+cheap,compound_01,B,answer,1400
+strong,compound_14,C,subagent_1,400
+strong,compound_18,C,subagent_1,400
+strong,compound_19,C,subagent_1,400
+strong,compound_14,D,subagent_1,400
+strong,compound_18,D,subagent_1,400
+strong,compound_19,D,subagent_1,400

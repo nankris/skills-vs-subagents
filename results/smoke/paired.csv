@@ -1,0 +1,7 @@
+model,base,arm,n,wins,losses,full_pass_diff,parts_diff,mcnemar_exact_p
+strong,A,B,1,0,0,0.0,0,1.0
+strong,A,C,1,0,0,0.0,0,1.0
+strong,A,D,1,0,0,0.0,0,1.0
+strong,B,C,1,0,0,0.0,0,1.0
+strong,B,D,1,0,0,0.0,0,1.0
+strong,C,D,1,0,0,0.0,0,1.0

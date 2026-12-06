@@ -1,0 +1,31 @@
+scope,base,arm,jobs,wins,losses,diff,p,test
+ref,A,B,40,3,10,-0.175,0.09228515625,McNemar exact
+ref,A,C,40,3,8,-0.125,0.2265625,McNemar exact
+ref,A,D,40,2,9,-0.175,0.0654296875,McNemar exact
+ref,B,C,40,10,8,0.05,0.8145294189453125,McNemar exact
+ref,B,D,40,7,7,0.0,1.0,McNemar exact
+ref,C,D,40,1,3,-0.05,0.625,McNemar exact
+s1,A,B,40,2,14,-0.3,0.004180908203125,McNemar exact
+s1,A,C,40,4,3,0.025,1.0,McNemar exact
+s1,A,D,40,1,22,-0.525,5.7220458984375e-06,McNemar exact
+s1,B,C,40,14,1,0.325,0.0009765625,McNemar exact
+s1,B,D,40,3,12,-0.225,0.03515625,McNemar exact
+s1,C,D,40,0,22,-0.55,4.76837158203125e-07,McNemar exact
+s2,A,B,40,3,7,-0.1,0.34375,McNemar exact
+s2,A,C,40,6,7,-0.025,1.0,McNemar exact
+s2,A,D,40,5,12,-0.175,0.143463134765625,McNemar exact
+s2,B,C,40,8,5,0.075,0.5810546875,McNemar exact
+s2,B,D,40,6,9,-0.075,0.60723876953125,McNemar exact
+s2,C,D,40,0,6,-0.15,0.03125,McNemar exact
+s3,A,B,40,0,15,-0.375,6.103515625e-05,McNemar exact
+s3,A,C,40,3,10,-0.175,0.09228515625,McNemar exact
+s3,A,D,40,3,17,-0.35,0.0025768280029296875,McNemar exact
+s3,B,C,40,14,6,0.2,0.11531829833984375,McNemar exact
+s3,B,D,40,11,10,0.025,1.0,McNemar exact
+s3,C,D,40,0,7,-0.175,0.015625,McNemar exact
+pooled s1-s3,A,B,40,3,19,-0.2583333333333333,0.00065,"per-job sign-flip permutation; boot CI [-0.383, -0.133]; parts diff -0.233 [-0.383, -0.083]"
+pooled s1-s3,A,C,40,6,11,-0.05833333333333333,0.35425,"per-job sign-flip permutation; boot CI [-0.167, 0.050]; parts diff -0.058 [-0.192, 0.067]"
+pooled s1-s3,A,D,40,3,26,-0.35,0.0,"per-job sign-flip permutation; boot CI [-0.475, -0.217]; parts diff -1.108 [-1.317, -0.883]"
+pooled s1-s3,B,C,40,18,6,0.2,0.0066,"per-job sign-flip permutation; boot CI [0.075, 0.333]; parts diff 0.175 [0.017, 0.325]"
+pooled s1-s3,B,D,40,11,16,-0.09166666666666666,0.25005,"per-job sign-flip permutation; boot CI [-0.233, 0.050]; parts diff -0.875 [-1.092, -0.650]"
+pooled s1-s3,C,D,40,0,26,-0.29166666666666663,0.0,"per-job sign-flip permutation; boot CI [-0.375, -0.208]; parts diff -1.050 [-1.233, -0.875]"

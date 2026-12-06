@@ -1,0 +1,5 @@
+model,task,arm,full_pass,parts,math,code,digest,calls,tokens,seconds
+strong,compound_01,A,True,3,True,True,True,1,600,17.07
+strong,compound_01,B,True,3,True,True,True,2,1277,26.41
+strong,compound_01,C,True,3,True,True,True,5,2851,108.31
+strong,compound_01,D,True,3,True,True,True,4,1785,75.68

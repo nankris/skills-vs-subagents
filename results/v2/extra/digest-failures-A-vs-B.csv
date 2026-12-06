@@ -1,0 +1,10 @@
+arm,failed_checks,count
+A,required,1
+A,title_length,7
+A,word_limit,19
+B,"bullet_count,bullet_strings,exact_keys,position,required,title_length,title_prefix,title_string,valid_json,word_limit",3
+B,"bullet_count,bullet_strings,exact_keys,position,required,title_length,title_string,valid_json,word_limit",12
+B,"bullet_count,bullet_strings,exact_keys,required,title_length,title_string,valid_json,word_limit",13
+B,title_length,11
+B,"title_length,word_limit",3
+B,word_limit,15

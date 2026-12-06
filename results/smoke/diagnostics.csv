@@ -1,0 +1,5 @@
+model,arm,n,selection_parse_error,loaded_all_3,loaded_none,mean_loaded,split_parse_error,split_with_errors,mean_subagents_run,premerge_parts_pass,premerge_full_pass,merge_broke_parts,merge_fixed_parts
+strong,A,1,,,,,,,,,,,
+strong,B,1,0,1,0,3.0,,,,,,,
+strong,C,1,,,,,0,0,3.0,1.0,1.0,0,0
+strong,D,1,,,,,0,0,3.0,1.0,1.0,,
